@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jordan Applewhite — Dirt Road Organizing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1310; --panel:#161c17; --line:#242c24; --text:#e8e6dd; --dim:#9aa392; --moss:#8fbf6f; --amber:#e0a84e;
+  }
+  html{scroll-behavior:smooth}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:Inter,sans-serif;line-height:1.6}
+  ::selection{background:var(--moss);color:var(--bg)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 32px 120px}
+
+  /* ambient glow */
+  body::before{content:"";position:fixed;inset:0;background:
+    radial-gradient(700px 420px at 78% -8%, rgba(143,191,111,.13), transparent 60%),
+    radial-gradient(600px 380px at 8% 110%, rgba(224,168,78,.08), transparent 60%);
+    pointer-events:none}
+
+  nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--dim)}
+  nav .dot{color:var(--moss)}
+
+  .heronav{display:flex;justify-content:flex-start;gap:40px;margin-bottom:40px}
+  .heronav a{font-family:Inter,sans-serif;font-size:14.5px;font-weight:500;letter-spacing:.02em;color:var(--dim);text-decoration:none;padding-bottom:2px;border-bottom:1.5px solid transparent;transition:color .15s,border-color .15s}
+  .heronav a:hover{color:var(--text);border-bottom-color:var(--moss)}
+
+  .hero{padding:64px 0 20px;position:relative}
+  .hero .path{font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--moss);margin-bottom:26px}
+  .hero .path .c{color:var(--dim)}
+  h1{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(48px,7.5vw,96px);line-height:1.02;letter-spacing:-.01em;max-width:12em}
+  h1 .hl{color:var(--moss)}
+  .hero p.lede{margin-top:26px;max-width:36em;font-size:19px;color:var(--dim)}
+  .hero p.lede b{color:var(--text);font-weight:600}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px;border-radius:10px;overflow:hidden}
+  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--panel);padding:22px 20px}
+  .stat .n{font-family:"JetBrains Mono",monospace;font-size:26px;font-weight:600;color:var(--amber)}
+  .stat .l{font-size:13px;color:var(--dim);margin-top:4px}
+
+  h2{font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin:56px 0 26px;display:flex;align-items:center;gap:16px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;transition:border-color .2s}
+  .card:hover{border-color:var(--moss)}
+  .card .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .card h3{font-size:17px;font-weight:600}
+  .card .org{color:var(--moss);font-weight:500}
+  .card .when{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--dim);white-space:nowrap}
+  .card p{margin-top:10px;font-size:14.5px;color:var(--dim)}
+
+  .card.todo{border:1.5px dashed var(--amber);background:rgba(224,168,78,.05)}
+  .card.todo .tag{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--bg);background:var(--amber);border-radius:99px;padding:3px 10px;display:inline-block;margin-bottom:12px;font-weight:600}
+  .card.todo p{font-style:italic}
+
+  footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--dim)}
+  footer a{color:var(--text);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <nav class="heronav">
+      <a href="#work">Work</a>
+      <a href="#tools">Tools</a>
+      <a href="mailto:jordan@dirtroadorganizing.org">Contact</a>
+    </nav>
+    <h1>Building the bench our rural communities <span class="hl">deserve.</span></h1>
+    <p class="lede">I'm Jordan Applewhite, a field organizer and systems engineer who learns by doing. Through my role at Dirtroad Organizing I train and support rural organizers in how to run <b>targeted field programs</b>. I bring a software developer's mindset to campaign infrastructure: <b>data, workflows, and voter contact that scales.</b></p>
+  </section>
+
+  <h2 id="work">Work &amp; Organizing</h2>
+  <div class="grid">
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Alumni Support ·</span> Dirtroad Organizing</h3><span class="when">2025</span></div>
+      <p>Worked with dozens of rural candidates nationwide throughout their campaign cycles to run field-centric campaigns that connect with voters through empathetic listening and shared values.</p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Volunteer ·</span> Harrington for Select Board</h3><span class="when">2024</span></div>
+      <p>Led the targeted field program: phonebanks, volunteer training, mailer, daily candidate support. <a href="https://www.nytimes.com/2024/04/28/us/littleton-new-hampshire-mural.html" style="color:var(--moss);text-decoration:none;border-bottom:1px solid var(--line)">See NYT story.</a></p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Founder ·</span> Slim Pickin's</h3><span class="when">2022 —</span></div>
+      <p>Community-building space for night owls. A dive that's <em>not *not*</em> a gay bar.</p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Vice Chair ·</span> N. Grafton County Dems</h3><span class="when">2023 —</span></div>
+      <p>Rebuilt comms &amp; newsletter; led canvasses and phone banks; founded a new town committee; designed a block captain program.</p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Candidate ·</span> State Rep, Grafton 1</h3><span class="when">2022</span></div>
+      <p>1,000+ doors, lit, video, web, social. Endorsed by NH progressive groups.</p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">Founder &amp; SysEng ·</span> MoodHoops</h3><span class="when">2010 — 2022</span></div>
+      <p>Staff, workflows, device firmware, internal tools, brand, SEO, and a WordPress ecommerce operation.</p>
+    </div>
+
+  </div>
+
+  <h2 id="tools">Built This Cycle</h2>
+  <p class="lede" style="margin-top:0;font-size:16px;max-width:44em">Every tool below was built during the 2026 cycle, in the middle of real races. I'm an avid <b>open source</b> user and contributor, and I've spent the past year working at the edge of <b>agentic coding</b>, building with <b>open-weight models, cloud and local</b>. My philosophy is to meet users where they're at: integrating with Google Workspace, or packing a product's worth of functionality into a single html file that runs everywhere they need, not on a platform they must adopt. Capable tools in everyone's hands beat powerful tools behind a vendor's gate.</p>
+  <p class="lede" style="margin-top:14px;font-size:15px;font-style:italic;color:var(--dim)">Code or demos available on request.</p>
+  <div class="grid" style="margin-top:26px">
+
+    <div class="card">
+      <div class="top"><h3><span class="org">ganz ·</span> Google Workspace automation</h3><span class="when">Dirtroad</span></div>
+      <p>An internal portal for managing Dirtroad's Cohorts from application to alumni: Persons, Stages, Activities, automated across Drive, Sheets, Groups &amp; Gmail. <span style="color:var(--moss)">ganz</span></p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">absentee-chaser ·</span> daily chase lists</h3><span class="when">Candidates</span></div>
+      <p>One scheduled command fetches every county BOE report each morning and rebuilds the chase list before staff wake up. <span style="color:var(--moss)">absentee-chaser</span></p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">birdseye ·</span> campaign ops platform</h3><span class="when">Dirtroad</span></div>
+      <p>Voter file, targeting, turf cutting, power mapping, and canvassing. A full, FOSS operations platform. <span style="color:var(--moss)">birdseye</span></p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">do-map ·</span> live candidate map</h3><span class="when">Dirtroad</span></div>
+      <p>A live map of the Dirtroad network across 39 states; staff edit a Google Sheet, the map updates. Zero-maintenance by intent. <span style="color:var(--moss)">do-map</span></p>
+    </div>
+
+    <div class="card">
+      <div class="top"><h3><span class="org">field plan calculator ·</span> training aid</h3><span class="when">Candidates</span></div>
+      <p>Answers whether a door-knock plan can actually confirm its vote goal by Election Day: base + persuasion split, GOTV math, used live in trainings. <span style="color:var(--moss)">field-calc</span></p>
+    </div>
+
+  </div>
+
+  <footer>
+    <a href="mailto:jordan@dirtroadorganizing.org">jordan@dirtroadorganizing.org</a>
+    <span>© 2026 · built with linux &amp; stubbornness</span>
+  </footer>
+</div>
+</body>
+</html>
